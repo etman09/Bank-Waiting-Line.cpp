@@ -14,7 +14,7 @@ Arrays
 Queue Data Structure
 💻 How to Run
 Clone this repository:
-git clone https://github.com/etman09/Bank Waiting Line.cpp.git
+git clone https://github.com/etman09/Bank-Waiting-Line.cpp.git
 Open the project folder.
 Compile the source file:
 g++ main.cpp -o BankQueue
